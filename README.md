@@ -28,6 +28,7 @@
 | Data Security in Power BI                              | [Link](https://biwave.substack.com/p/power-bi-security)                             | _ |
 | Database Normalization in SQL                             | [Link](https://biwave.substack.com/p/normalization-in-sql)                             | _ |
 | Dataset Generation for Data Analysis                   | [Link](https://biwave.substack.com/p/datasets-for-data-analysis)                    | [Link](https://github.com/Mikhail-Mks/Media/tree/main/Dataset%20Generation%20prompts)|
+| Data Warehouse                   | [Link](https://biwave.substack.com/p/data-warehouse)                    ||
 | DAX Functions                         | [Link](https://biwave.substack.com/p/dax-functions)                | _ |
 | DAX Formulas Debugging                          | [Link](https://biwave.substack.com/p/dax-formulas-debugging)                | _ |
 | Debugging in SQL                          | [Link](https://biwave.substack.com/p/debugging-in-sql)                | _ |
