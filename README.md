@@ -62,6 +62,7 @@
 | SQL Text manipulation                           | [Link](https://biwave.substack.com/p/text-manipulation-in-sql)                    | _ |
 | SQL Subqueries vs CTEs vs Derived Tables                           | [Link](https://biwave.substack.com/p/sql-subqueries-cte-derived-tables)                    | _ |
 | SQL Performance optimisation                           | [Link](https://biwave.substack.com/p/10-sql-performance-optimization-tricks)                    | _ |
+| Temporary Tables and Views in SQL                          | [Link](https://biwave.substack.com/p/temp-tables-and-views-in-sql)                    | _ |
 | Time Intelligence in Power BI                          | [Link](https://biwave.substack.com/p/power-bi-time-intelligence)                    | _ |
 | Time Intelligence in SQL                         | [Link](https://biwave.substack.com/p/time-intelligence-in-sql)                    | _ |
 | Time-Series Analysis in Python                        | [Link](https://biwave.substack.com/p/time-series-analysis-in-python)                    | _ |
